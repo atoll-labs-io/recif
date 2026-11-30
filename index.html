@@ -17,9 +17,10 @@
     background: linear-gradient(to bottom, var(--sable) 0, rgba(241, 227, 188, .9) 600px, rgba(241, 227, 188, .35) 100%),
       url(assets/sable.png) repeat, url(assets/sable.png) 240px 180px / 300px repeat,
       linear-gradient(to bottom, var(--sable) 0%, #ead8a8 55%, #d9c290 100%); }
+  .cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .accroche { background: rgba(241, 227, 188, .85); border-radius: 8px; padding: 2px 6px; }
   header { background: var(--eau); }
-  header img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: cover; }
+  header img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; }
   main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
   h1, h2 { font-family: Anton, Impact, sans-serif; font-weight: 400; letter-spacing: .02em; color: #fff;
     -webkit-text-stroke: 2px var(--encre); paint-order: stroke fill; text-transform: uppercase; }
@@ -39,9 +40,9 @@
 </style>
 </head>
 <body>
-<header><img src="assets/banniere.jpg" alt="L'Atoll du Crabe : un fond marin en dessin, sable, algues et coquillages" width="2560" height="680"></header>
+<header><img src="assets/entete.jpg" alt="L'Atoll du Crabe : bienvenue au récif. Un récif dessiné, coraux et algues sur le sable." width="2560" height="760"></header>
 <main>
-  <h1>La communauté</h1>
+  <h1 class="cache">L'Atoll du Crabe : bienvenue au récif</h1>
   <p class="accroche">Une IA locale et un robot fait maison. Un short du lundi au vendredi et une vidéo longue par mois.</p>
 
   <h2>Les vidéos</h2>
