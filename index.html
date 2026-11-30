@@ -17,7 +17,7 @@
     background: linear-gradient(to bottom, var(--sable) 0, rgba(241, 227, 188, .9) 600px, rgba(241, 227, 188, .35) 100%),
       url(assets/sable.png) repeat, url(assets/sable.png) 240px 180px / 300px repeat,
       linear-gradient(to bottom, var(--sable) 0%, #ead8a8 55%, #d9c290 100%); }
-  .accroche, .note { background: rgba(241, 227, 188, .85); border-radius: 8px; padding: 2px 6px; }
+  .accroche { background: rgba(241, 227, 188, .85); border-radius: 8px; padding: 2px 6px; }
   header { background: var(--eau); }
   header img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: cover; }
   main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
@@ -27,21 +27,13 @@
   .accroche { text-align: center; margin: 0 0 28px; }
   h2 { font-size: 1.6rem; color: var(--titre); margin: 32px 0 12px; }
   ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
-  a.lien, span.lien, .souhait { border: 3px solid var(--encre); border-radius: 14px; background: #fff;
+  a.lien, span.lien { border: 3px solid var(--encre); border-radius: 14px; background: #fff;
     box-shadow: 0 4px 0 var(--encre); }
   a.lien, span.lien { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px;
     color: var(--encre); text-decoration: none; font-weight: 600; }
   a.lien:hover, a.lien:focus-visible { transform: translateY(2px); box-shadow: 0 2px 0 var(--encre); outline: none; }
   a.lien small, span.lien small { font-weight: 400; opacity: .7; }
   span.lien { opacity: .55; box-shadow: none; background: #fffaf0; }
-  .souhait { padding: 14px 18px; }
-  .souhait h3 { margin: 0 0 2px; font-size: 1.05rem; }
-  .souhait p { margin: 0; }
-  .jauge { margin-top: 10px; height: 18px; border: 3px solid var(--encre); border-radius: 10px; background: #fffaf0; overflow: hidden; }
-  .jauge span { display: block; height: 100%; min-width: 0; background: var(--corail); border-right: 3px solid var(--encre); }
-  .jauge span[style="width:0%"] { border-right: 0; }
-  .montant { margin-top: 6px !important; font-size: .9rem; opacity: .75; }
-  .note { font-size: .9rem; opacity: .75; margin: 10px 0 0; }
   footer { text-align: center; font-size: .85rem; opacity: .75; padding: 0 16px 32px; }
   footer a { color: inherit; }
 </style>
@@ -75,11 +67,8 @@
 
   <h2>La liste de souhaits</h2>
   <ul>
-    <li class="souhait"><h3>La carte graphique</h3><p>Le cerveau du crabe : il parle et écoute en même temps, tout en local.</p><p class="montant">En cours de réflexion</p></li>
-    <li class="souhait"><h3>Le switch réseau</h3><p>Cloisonner le réseau de l&#x27;atelier : les machines ouvertes sur Internet d&#x27;un côté, la maison de l&#x27;autre.</p><p class="montant">En cours de réflexion</p></li>
-    <li class="souhait"><h3>Le NAS</h3><p>La mémoire du crabe : ses données et les sauvegardes, à la maison.</p><p class="montant">En cours de réflexion</p></li>
+    <li><a class="lien" rel="noopener" href="https://ko-fi.com/atollducrabe/shop">Ce que vos dons financent <small>Ko-fi</small></a></li>
   </ul>
-  <p class="note">Les jauges suivent les dons réellement reçus. Mise à jour du 30/11/2026.</p>
 </main>
 <footer>Un projet d'<a href="https://atoll-labs.eu">ATOLL LABS</a>. Cette page ne dépose aucun cookie et ne mesure rien.</footer>
 </body>
