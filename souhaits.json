@@ -10,7 +10,7 @@
     {
       "nom": "Le switch réseau",
       "pour": "Cloisonner le réseau de l'atelier : les machines ouvertes sur Internet d'un côté, la maison de l'autre.",
-      "objectif": 246,
+      "objectif": null,
       "recu": 0
     },
     {

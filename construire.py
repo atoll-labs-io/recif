@@ -23,7 +23,7 @@ for s in data["souhaits"]:
             f'<p class="montant">{euros(s["recu"])} sur {euros(s["objectif"])}</p>'
         )
     else:
-        jauge = '<p class="montant">Prix en cours de choix</p>'
+        jauge = '<p class="montant">En cours de réflexion</p>'
     items.append(f'<li class="souhait"><h3>{nom}</h3><p>{pour}</p>{jauge}</li>')
 
 maj = date.fromisoformat(data["maj"]).strftime("%d/%m/%Y")
