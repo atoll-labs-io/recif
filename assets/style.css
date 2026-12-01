@@ -17,6 +17,7 @@ nav a { display: block; padding: 10px 12px; color: var(--sable); text-decoration
   font-family: Anton, Impact, sans-serif; text-transform: uppercase; }
 nav a:hover, nav a:focus-visible { color: var(--titre); outline: none; }
 nav a[aria-current="page"] { color: var(--titre); box-shadow: inset 0 -4px 0 var(--titre); }
+@media (max-width: 480px) { nav ul { gap: 0; padding: 0; } nav a { padding: 10px 7px; font-size: .9rem; letter-spacing: .02em; } }
 
 main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
 h1, h2 { font-family: Anton, Impact, sans-serif; font-weight: 400; letter-spacing: .02em; color: #fff;
