@@ -35,6 +35,11 @@
   a.lien:hover, a.lien:focus-visible { transform: translateY(2px); box-shadow: 0 2px 0 var(--encre); outline: none; }
   a.lien small, span.lien small { font-weight: 400; opacity: .7; }
   span.lien { opacity: .55; box-shadow: none; background: #fffaf0; }
+  h3 { font-size: 1rem; margin: 20px 0 8px; }
+  ul.souhaits { gap: 6px; }
+  ul.souhaits li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 14px;
+    background: rgba(255, 250, 240, .8); border: 2px dashed var(--encre); border-radius: 10px; }
+  ul.souhaits small { opacity: .7; white-space: nowrap; }
   footer { text-align: center; font-size: .85rem; opacity: .75; padding: 0 16px 32px; }
   footer a { color: inherit; }
 </style>
@@ -67,8 +72,25 @@
   </ul>
 
   <h2>La liste de souhaits</h2>
+  <p>Chaque souhait est présenté en vidéo avant d'entrer dans la boutique Ko-fi, où un don peut lui être fléché.</p>
   <ul>
     <li><a class="lien" rel="noopener" href="https://ko-fi.com/atollducrabe/shop">Ce que vos dons financent <small>Ko-fi</small></a></li>
+  </ul>
+  <h3>La puissance de calcul du crabe</h3>
+  <ul class="souhaits">
+    <li>Une carte graphique <small>en réflexion</small></li>
+    <li>Un NAS, pour sa mémoire <small>en réflexion</small></li>
+    <li>Un cluster de GPU, pour son cerveau <small>en réflexion</small></li>
+  </ul>
+  <h3>Le réseau de l'atelier</h3>
+  <ul class="souhaits">
+    <li>Un switch administrable <small>en réflexion</small></li>
+  </ul>
+  <h3>La création de contenu</h3>
+  <ul class="souhaits">
+    <li>Une caméra embarquée <small>en réflexion</small></li>
+    <li>Une caméra <small>en réflexion</small></li>
+    <li>Des éclairages <small>en réflexion</small></li>
   </ul>
 </main>
 <footer>Un projet d'<a href="https://atoll-labs.eu">ATOLL LABS</a>. Cette page ne dépose aucun cookie et ne mesure rien.</footer>
